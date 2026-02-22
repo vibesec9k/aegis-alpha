@@ -1,0 +1,29 @@
+# config/tools.yaml
+tools:
+  nmap:
+    path: "/usr/bin/nmap"
+    quick_options: "-sV --top-ports 1000"
+    full_options: "-sV -sC -O -p-"
+    stealth_options: "-sS -sV -T2 -f"
+    
+  masscan:
+    path: "/usr/bin/masscan"
+    rate: "1000"
+    
+  nuclei:
+    path: "/usr/bin/nuclei"
+    templates:
+      cves: "-t http/cves/"
+      misconfig: "-t misconfiguration/"
+      exposures: "-t exposures/"
+      
+  searchsploit:
+    path: "/usr/bin/searchsploit"
+    
+  metasploit:
+    path: "/usr/bin/msfconsole"
+    
+parallel_execution:
+  enabled: true
+  max_concurrent: 5
+  safe_tools: ["nmap", "nuclei", "searchsploit"]

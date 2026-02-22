@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data files
+data/knowledge_graph/*
+!data/knowledge_graph/.gitkeep
+data/vector_db/*
+!data/vector_db/.gitkeep
+data/states/*
+!data/states/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Security
+*.key
+*.pem
+*.crt
+secrets/
+credentials/
+
+# Large files
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.joblib
+
+# Virtual Environment
+venv/
+env/
+.env/
+
+# Coverage
+.coverage
+htmlcov/
+.coverage.*
+*.cover
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
